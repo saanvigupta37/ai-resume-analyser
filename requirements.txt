@@ -1,0 +1,7 @@
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+pdfminer3>=2018.12.3
+pdfminer.six>=20221105
+plotly>=5.17.0
+reportlab>=4.0.0
