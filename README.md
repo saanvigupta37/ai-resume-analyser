@@ -26,7 +26,7 @@ A skill-based resume analyser that extracts technical skills from PDF resumes an
 
 ## Live Demo
 
-[https://saanvigupta37-ai-resume-analyser.streamlit.app](https://ai-resume-analyser-6efbkf4jw5jaikqewgeshs.streamlit.app/)
+[https://ai-resume-analyser-6efbkf4jw5jaikqewgeshs.streamlit.app/](https://ai-resume-analyser-6efbkf4jw5jaikqewgeshs.streamlit.app/)
 
 ## Local Setup
 
